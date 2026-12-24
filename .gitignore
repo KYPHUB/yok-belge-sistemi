@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# Ortam değişkenleri
+.env*.local
+.env
+
+# Yerel veri: veritabanı, yüklenen belgeler, yedekler
+veri/
+yedekler/
+
+# node_modules'tan kopyalanan OCR / PDF dosyaları (npm install ile yeniden oluşur)
+public/ocr/
+public/pdfjs/
+
+# Claude Code yerel ayarları
+.claude/
