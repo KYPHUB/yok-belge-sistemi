@@ -57,7 +57,7 @@ kurulum/bakım gerektirmez, tüm arşiv tek dosyadır ve yedeklemek kopyalamak k
 
 ## Kurulum
 
-Gereksinim: **Node.js 20 veya üzeri** (https://nodejs.org).
+Gereksinim: **Node.js 22 veya üzeri** (https://nodejs.org).
 
 ```powershell
 git clone https://github.com/KYPHUB/yok-belge-sistemi.git
