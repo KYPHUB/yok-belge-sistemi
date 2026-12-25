@@ -78,10 +78,13 @@ Komutları `cmd` (Komut İstemi) penceresinde çalıştırın; PowerShell bazı 
 ```bat
 git clone https://github.com/KYPHUB/yok-belge-sistemi.git
 cd yok-belge-sistemi
-npm install
+npm ci --ignore-scripts
 npm run build
 npm start
 ```
+
+`--ignore-scripts` gereklidir: veritabanı kütüphanesi hazır gelir, bu seçenek olmadan npm onu gereksiz yere
+derlemeye çalışır ve Python ile Visual Studio araçları ister.
 
 Sonra tarayıcıda **http://localhost:3000** adresini açın. Sistemde hiç kullanıcı yoksa **İlk Kurulum**
 ekranı gelir: burada ilk yöneticinin **kullanıcı adını ve şifresini** belirlersiniz

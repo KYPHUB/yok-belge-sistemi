@@ -18,7 +18,9 @@ if errorlevel 1 (
 
 if not exist "node_modules\next\package.json" (
   echo Ilk kurulum yapiliyor, birkac dakika surebilir...
-  call npm install
+  rem --ignore-scripts: veritabani kutuphanesi hazir gelir; npm bosuna derlemeye
+  rem calisip Python/Visual Studio istemesin
+  call npm ci --ignore-scripts
   if errorlevel 1 goto hata
 )
 
