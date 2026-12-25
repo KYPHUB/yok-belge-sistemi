@@ -51,15 +51,31 @@ bağlantısı gerekmez, lisans maliyeti yoktur. Tüm veri tek bir klasörde duru
 | Stil | Tailwind CSS |
 
 **Neden SQLite?** Bir enstitünün belge hacmi (on binlerce belge) için fazlasıyla hızlıdır,
-kurulum/bakım gerektirmez, tüm arşiv tek dosyadır ve yedeklemek kopyalamak kadar kolaydır.
+kurulum/bakım gerektirmez, kayıtların tamamı tek dosyadadır ve arşiv tek komutla yedeklenir.
 
 ---
 
 ## Kurulum
 
-Gereksinim: **Node.js 22 veya üzeri** (https://nodejs.org).
+### Kolay kurulum (Windows)
 
-```powershell
+1. https://nodejs.org adresinden **LTS** sürümünü indirip kurun (**22 veya üzeri** olmalı).
+2. Bu sayfanın üstündeki yeşil **Code → Download ZIP** düğmesiyle programı indirin ve ZIP'i kalıcı bir
+   klasöre çıkarın (ör. `C:\BelgeArsivi`). ZIP'in içinden doğrudan çalıştırmayın.
+3. Klasördeki **`Baslat.bat`** dosyasına çift tıklayın. İlk açılışta gerekli dosyaları indirip programı
+   hazırlar; internet gerekir ve birkaç dakika sürebilir. Bitince tarayıcı kendiliğinden açılır.
+   Windows "bilgisayarınızı korudu" uyarısı verirse *Ek bilgi → Yine de çalıştır* deyin.
+4. **İlk Kurulum** ekranında yönetici kullanıcı adınızı ve şifrenizi belirleyin (hazır bir hesap yoktur).
+
+Sonraki günlerde `Baslat.bat` dosyasına çift tıklamanız yeterlidir. Açılan siyah pencere programın
+kendisidir: kullanırken kapatmayın, küçültün. Masaüstüne koymak için dosyaya sağ tıklayıp
+*Gönder → Masaüstü (kısayol oluştur)* deyin.
+
+### Komutla kurulum
+
+Komutları `cmd` (Komut İstemi) penceresinde çalıştırın; PowerShell bazı bilgisayarlarda `npm` komutunu engeller.
+
+```bat
 git clone https://github.com/KYPHUB/yok-belge-sistemi.git
 cd yok-belge-sistemi
 npm install
@@ -67,7 +83,7 @@ npm run build
 npm start
 ```
 
-Tarayıcıda **http://localhost:3000** açın. Sistemde hiç kullanıcı yoksa **İlk Kurulum**
+Sonra tarayıcıda **http://localhost:3000** adresini açın. Sistemde hiç kullanıcı yoksa **İlk Kurulum**
 ekranı gelir: burada ilk yöneticinin **kullanıcı adını ve şifresini** belirlersiniz
 (hazır/varsayılan bir hesap yoktur).
 
@@ -107,7 +123,6 @@ Windows Güvenlik Duvarı'nda 3000 numaralı porta izin vermeniz gerekebilir.
 | `GUVENLI_CEREZ` | `false` | HTTPS ile yayınlıyorsanız `true` |
 | `INDIRME_BAGLANTI_SURESI_SN` | `3600` | İndirme bağlantısı süresi |
 | `OTURUM_SURESI_GUN` | `7` | Oturum süresi |
-| `DAVET_SURESI_SAAT` | `72` | Davet / şifre sıfırlama bağlantısı süresi |
 | `MAKS_DOSYA_MB` | `50` | En büyük dosya boyutu |
 
 ---

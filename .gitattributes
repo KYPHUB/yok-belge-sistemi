@@ -1,0 +1,2 @@
+# Windows toplu is dosyalari CRLF kalmali (ZIP indirmede de)
+*.bat -text

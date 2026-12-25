@@ -14,9 +14,6 @@ export const INDIRME_SURESI_SN = Number(process.env.INDIRME_BAGLANTI_SURESI_SN |
 /** Oturum süresi (gün) */
 export const OTURUM_SURESI_GUN = Number(process.env.OTURUM_SURESI_GUN || 7)
 
-/** Davet / şifre sıfırlama bağlantısı süresi (saat) */
-export const DAVET_SURESI_SAAT = Number(process.env.DAVET_SURESI_SAAT || 72)
-
 /** HTTPS arkasında çalışıyorsanız true yapın (çerezler yalnızca HTTPS'te gönderilir). */
 export const GUVENLI_CEREZ = process.env.GUVENLI_CEREZ === 'true'
 
